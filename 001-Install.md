@@ -1,7 +1,7 @@
 There are options when it comes to getting things installed, so choose your own adventure!
 
 1. Install Ruby and Rails directly on your machine.
-2. Install a (version manager)[https://www.ruby-lang.org/en/documentation/installation/#managers], and then use that to install one or more versions and to toggle between versions as needed.
+2. Install a [version manager](https://www.ruby-lang.org/en/documentation/installation/#managers), and then use that to install one or more versions and to toggle between versions as needed.
 3. Install nothing locally, and just use a cloud setup. E.g. AWS --> Cloud9. See a [demo here](https://gorails.com/episodes/aws-cloud9-ruby-on-rails-development) and [cost here](https://aws.amazon.com/cloud9/pricing/).
 
 # Setup
@@ -29,7 +29,7 @@ Great, now it is important to update that file with an instruction to always use
 - Run in terminal `open ~/.zshrc -e` to open file in default text editor.
 - Paste the eval line from the `rbenv init` output to to always use on startup: `eval "$(rbenv init - zsh)"`
 
-## Ruby Install
+# Ruby Install
 
 Install the latest version of Ruby, but first we need to identify the latest version. 
 
