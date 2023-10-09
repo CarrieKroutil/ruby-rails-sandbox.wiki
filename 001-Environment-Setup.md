@@ -3,6 +3,16 @@ First, if you have not written any code on your Mac before, there are some pre-s
 - Open up a terminal and run `xcode-select --install`.
 - Then run `xcode-select -p` to see the install location and confirm it was installed.
 - Install [Homebrew](https://brew.sh) Package Manager for macOS by running the script provided on the homepage.
+  
+``` terminal
+After the installation completes, run these two commands in your terminal to add Homebrew to your PATH:    
+    (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> /Users/carrie/.zprofile
+    eval "$(/opt/homebrew/bin/brew shellenv)"
+
+To prevent analytic collection (learn more at https://docs.brew.sh/Analytics):
+    brew analytics off
+```
+
 - Then run `brew` to see options and confirm it is installed.
 
 **Git**: Download and install Git - https://git-scm.com/. Or use Homebrew - `brew install git`
@@ -24,7 +34,7 @@ There are options for getting things installed, so choose your adventure!
 
 In this repo, we will use option 2, the `rbenv` version manager on macOS.
 
-Now that is out of the way, on to using Homebrew to install the [rbenv](https://github.com/rbenv/rbenv#readme) package.
+Ready to get started? Use Homebrew to install the [rbenv](https://github.com/rbenv/rbenv#readme) package by following:
 
 - Run in terminal `brew install rbenv ruby-build`.
 - Then run `rbenv init` to confirm it installed.
