@@ -4,14 +4,11 @@ First, if you have not written any code on your Mac before, there are some pre-s
 - Then run `xcode-select -p` to see the install location and confirm it was installed.
 - Install [Homebrew](https://brew.sh) Package Manager for macOS by running the script provided on the homepage.
   
-``` terminal
-After the installation completes, run these two commands in your terminal to add Homebrew to your PATH:    
-    (echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> /Users/carrie/.zprofile
-    eval "$(/opt/homebrew/bin/brew shellenv)"
+- After the installation completes, run the commands provided above in your terminal to add Homebrew to your PATH. E.g.    
+`(echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> /Users/carrie/.zprofile` & 
+`eval "$(/opt/homebrew/bin/brew shellenv)"`
 
-To prevent analytic collection (learn more at https://docs.brew.sh/Analytics):
-    brew analytics off
-```
+- To prevent analytic collection (learn more at https://docs.brew.sh/Analytics): `brew analytics off`
 
 - Then run `brew` to see options and confirm it is installed.
 
@@ -66,3 +63,15 @@ Must haves:
 Nice to haves:
 - Search for "winter is coming" theme (by John Papa) to change the look-n-feel of vscode. You can install and "Set color theme" you like.
 - Next, search for "material icon theme" (by Philipp Kief) and install, then "Set icon theme" to material.
+
+> The PATH is a collection of folders/directories where your command-line application (like Terminal or PowerShell) looks for software.
+
+- Last, add VSCode to your system PATH, so that you can open a file/folder with VSCode on any directory (could have already been done w/initial install of VSCode, but just in case if not).
+    - Open up Visual Studio Code
+    - Press the keyboard shortcut **Cmd + Shift + P** (macOS) or Ctrl + Shift + P (Windows) to bring up the Command Palette.
+    - The Command Palette is like a mini-Terminal specifically for VSCode. We can use it to issue instructions to the text editor. It consists of an input.
+    - Keep the opening **>** bracket and search for the text **Shell Command**. As you type, the list of commands will filter to those that match your search term.
+    - Look for the option **Shell Command: Install 'code' command in PATH**. You can use your arrow keys to navigate to the option if it is not the first choice.
+    - Once the option is highlighted, press **Enter**. VSCode should add its installation directory to the PATH.
+    - Moving forward, if you are using your Terminal/PowerShell, you can open VSCode in any directory/project with the command **code**.
+    - **code** is the name of the program and the **dot** indicates "the current directory". So **code .** means "open the current folder with the VSCode". You'll then be able to see the files and folders within VSCode.
