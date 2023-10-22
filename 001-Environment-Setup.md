@@ -56,3 +56,13 @@ Install the latest version of Ruby, but first we need to identify the latest ver
 - Then run `rbenv install 3.2.2` or whatever the # is for you.
 - Last, run `rbenv global 3.2.2` to always use with commands.
 - Run `ruby -v` to see the active version.
+
+# VSCode Extensions & Settings
+
+Must haves:
+- Search for "ruby" (by Peng Lv) in the [VS Code Extension Gallery](https://code.visualstudio.com/docs/editor/extension-gallery) and install it!
+- Next, search for "code runner" (by Jun Han) and install that extension.
+
+Nice to haves:
+- Search for "winter is coming" theme (by John Papa) to change the look-n-feel of vscode. You can install and "Set color theme" you like.
+- Next, search for "material icon theme" (by Philipp Kief) and install, then "Set icon theme" to material.
