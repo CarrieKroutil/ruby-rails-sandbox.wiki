@@ -56,6 +56,8 @@ Install the latest version of Ruby, but first we need to identify the latest ver
 
 # VSCode Extensions & Settings
 
+**NOTE: Both must haves are deprecated as of 2023-10-22, and the replacement, Ruby LSP is buggy and crashes. 🤷‍♀️ **
+
 Must haves:
 - Search for "ruby" (by Peng Lv) in the [VS Code Extension Gallery](https://code.visualstudio.com/docs/editor/extension-gallery) and install it!
 - Next, search for "code runner" (by Jun Han) and install that extension.
