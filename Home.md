@@ -13,6 +13,8 @@ Ok, now that we've covered that - next Q: What is **Rails**?
 
 Feel free to take a journey on your own via: https://gorails.com/start.
 
+A more in-depth path is to read [99 Bottles of OOP - Ruby Version](https://sandimetz.com/99bottles-sample-ruby) with related [code repo here](https://github.com/sandimetz/99bottles_ruby).
+
 # Tools 
 
 - [VS Code](https://code.visualstudio.com) for IDE (Integrated Development Environment). 
