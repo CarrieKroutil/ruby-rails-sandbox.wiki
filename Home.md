@@ -21,7 +21,9 @@ Feel free to take a journey on your own via: https://gorails.com/start.
 
 A more in-depth path is to read [99 Bottles of OOP - Ruby Version](https://sandimetz.com/99bottles-sample-ruby) with related [code repo here](https://github.com/sandimetz/99bottles_ruby).
 
-Or take the Learn Enough course, [Learn professional-grade web application development with Ruby on Rails 7](https://www.learnenough.com/ruby-on-rails-7th-edition).
+Or take the Learn Enough course, [Learn professional-grade web application development with Ruby on Rails 7](https://www.learnenough.com/ruby-on-rails-7th-edition)
+
+- which goes through book: [Ruby on Rails Tutorial: Learn Web Development with Rails (Addison-Wesley Professional Ruby Series) 7th Edition](https://www.amazon.com/Ruby-Rails-Tutorial-Addison-Wesley-Professional/dp/013804984X).
 
 Or one of these Udemy courses: [Learn to Code with Ruby](https://www.udemy.com/course/learn-to-code-with-ruby-lang) and [Ruby on Rails: Learn 25+ gems and build a Startup MVP 2023](https://www.udemy.com/course/ruby-on-rails-6-learn-20-gems-build-an-e-learning-platform).
 
