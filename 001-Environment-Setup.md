@@ -29,7 +29,7 @@ There are options for getting things installed, so choose your adventure!
 2. Install a [version manager](https://www.ruby-lang.org/en/documentation/installation/#managers), and then use that to install one or more versions and to toggle between versions as needed.
 3. Install nothing locally, and just use a cloud setup. E.g. AWS --> Cloud9. See a [demo here](https://gorails.com/episodes/aws-cloud9-ruby-on-rails-development) and [cost here](https://aws.amazon.com/cloud9/pricing/).
 
-In this repo, we will use option 2, the `rbenv` version manager on macOS.
+In this repo, we will use option 2, the `rbenv` version manager on macOS. However, ASDF is a another popular choice, see [Getting Started with ASDF](https://asdf-vm.com/guide/getting-started.html) to learn more.
 
 Ready to get started? Use Homebrew to install the [rbenv](https://github.com/rbenv/rbenv#readme) package by following:
 
