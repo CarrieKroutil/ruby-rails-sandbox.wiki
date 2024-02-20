@@ -76,4 +76,4 @@ Nice to haves:
     - Look for the option **Shell Command: Install 'code' command in PATH**. You can use your arrow keys to navigate to the option if it is not the first choice.
     - Once the option is highlighted, press **Enter**. VSCode should add its installation directory to the PATH.
     - Moving forward, if you are using your Terminal/PowerShell, you can open VSCode in any directory/project with the command **code**.
-    - **code** is the name of the program and the **dot** indicates "the current directory". So **code .** means "open the current folder with the VSCode". You'll then be able to see the files and folders within VSCode.
+    - **code** is the name of the program and the **dot** indicates "the current directory". Type `code .` to "open the current folder with the VSCode" to see the files and folders within the IDE.
