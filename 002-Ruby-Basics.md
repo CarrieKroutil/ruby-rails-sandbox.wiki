@@ -21,8 +21,9 @@ The terminal allows us to use text commands to issue operations to our operating
 
 ## Via Interactive Ruby (irb)
 
-Interactive Ruby is a temporary scratchpad that allows Ruby code to run within VSCode. This program is considered a `REPL` which stands for Read, Eval, Print, Loop. Any written code will be lost unless saved in a `.rb` file.0
+Interactive Ruby is a temporary scratchpad that allows Ruby code to run within VSCode. This program is considered a `REPL` which stands for Read, Eval, Print, Loop. Any written code will be lost unless saved in a `.rb` file.
 
 1. In a terminal window, type `irb` and press Enter.
 1. Type `1 + 1` and press Enter.
     1. Output of `=> 2` should be shown as the evaluation of the line.
+1. Type `exit` and press Enter to quit irb.
