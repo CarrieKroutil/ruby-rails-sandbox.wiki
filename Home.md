@@ -19,6 +19,8 @@ Feel free to take a journey on your own via: https://gorails.com/start.
 
 # Learn More
 
+Read [The Rails Doctrine](https://rubyonrails.org/doctrine) and peruse through [this site](https://franzejr.github.io/best-ruby/index.html) filled with tips, idioms, refactoring, and best practices!
+
 A more in-depth path is to read [99 Bottles of OOP - Ruby Version](https://sandimetz.com/99bottles-sample-ruby) with related [code repo here](https://github.com/sandimetz/99bottles_ruby).
 
 Or take the Learn Enough course, [Learn professional-grade web application development with Ruby on Rails 7](https://www.learnenough.com/ruby-on-rails-7th-edition)
