@@ -27,3 +27,9 @@ Interactive Ruby is a temporary scratchpad that allows Ruby code to run within V
 1. Type `1 + 1` and press Enter.
     1. Output of `=> 2` should be shown as the evaluation of the line.
 1. Type `exit` and press Enter to quit irb.
+
+# Ruby Syntax and Methods
+
+- puts - output with line break
+- print - output without line break
+- p - output more literally
