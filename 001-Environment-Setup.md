@@ -3,6 +3,7 @@ First, if you have not written any code on your Mac before, there are some pre-s
 - Open up a terminal and run `xcode-select --install`.
 - Then run `xcode-select -p` to see the install location and confirm it was installed.
 - Install [Homebrew](https://brew.sh) Package Manager for macOS by running the script provided on the homepage.
+    - Run `brew help` to get started or see [docs.brew.sh](https://docs.brew.sh) to learn more.
   
 - After the installation completes, run the commands provided above in your terminal to add Homebrew to your PATH. E.g.    
 `(echo; echo 'eval "$(/opt/homebrew/bin/brew shellenv)"') >> /Users/carrie/.zprofile` & 
