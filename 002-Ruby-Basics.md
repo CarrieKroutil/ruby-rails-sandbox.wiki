@@ -92,7 +92,7 @@ It supports different database backends:
  ```
 
 
-## When finished with server or console
+## Quit server or console
 
 - Cmd + k to clear terminal 
 - Exit to reset env variables
