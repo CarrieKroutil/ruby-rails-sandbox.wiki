@@ -91,12 +91,22 @@ It supports different database backends:
  rails dbconsole # Opens the database console for the current environment.
  ```
 
+To Quit for each type:
+
+- For PostgreSQL: Type `\q` and press Enter.
+- For MySQL: Type `exit` or `quit` and press Enter.
+- For SQLite: Type `.exit` or `.quit` and press Enter.
 
 ## Quit server or console
 
 - Cmd + k to clear terminal 
 - Exit to reset env variables
 - Q to quit prompt
+
+Alternative Ways to Quit:
+
+- Press CTRL + D (EOF - End of File). This works as a universal way to close the console.
+- Press CTRL + C to interrupt the process and return to the shell.
 
 ## Rails Generator 
 
